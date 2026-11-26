@@ -26,7 +26,7 @@ a desired goal state is reached.
 ![kinds of nodes](https://github.com/diego-oniarti/Thesis_bachelor/blob/master/figures/cards.png)
 
 A more in-dept discussion of this project and the design rationale behind it
-can be found in my [bachelor's thesis](https://github.com/diego-oniarti/Thesis_bachelor).
+can be found in my [bachelor's thesis](https://github.com/diego-oniarti/Thesis_bachelor/blob/master/main.pdf).
 
 # Usage
 ```
