@@ -25,8 +25,8 @@ The simulator also gives warnings about infinite loops, as well as showing when
 a desired goal state is reached.
 ![kinds of nodes](https://github.com/diego-oniarti/Thesis_bachelor/blob/master/figures/cards.png)
 
-A more in-dept discussion of this project and the design rationale behind it
-can be found in my [bachelor's thesis](https://github.com/diego-oniarti/Thesis_bachelor/blob/master/main.pdf).
+My [bachelor's thesis (PDF, in Italian)](https://diego-oniarti.github.io/static/bachelor-thesis.pdf)
+describes the simulator and explains its design.
 
 # Usage
 ```
